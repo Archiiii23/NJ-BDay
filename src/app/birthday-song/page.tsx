@@ -247,7 +247,7 @@ export default function BirthdaySongPage() {
                   src="/assets/images/birthday-photo.jpg"
                   alt="Birthday photo of the person being celebrated"
                   className="w-full h-full object-cover"
-                  style={{ display: photoLoaded ? 'block' : 'none' }}
+                  style={{ display: photoLoaded ? 'block' : 'none', objectPosition: '20% center' }}
                   onLoad={() => setPhotoLoaded(true)}
                   onError={() => setPhotoLoaded(false)}
                 />

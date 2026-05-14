@@ -106,88 +106,18 @@ export default function BirthdayCakeModal({ onClose }: BirthdayCakeModalProps) {
           ))}
         </div>
 
-        {/* Cake SVG */}
+        {/* Cake Image */}
         <div className="relative mb-6 flex flex-col items-center">
-          {/* Candles */}
-          <div className="flex items-end justify-center gap-2 mb-1 relative" style={{ height: 50 }}>
-            {candles.map((candle, i) => (
-              <div key={i} className="flex flex-col items-center" style={{ gap: 0 }}>
-                {/* Flame */}
-                {!candlesBlown && (
-                  <div
-                    className="candle-flame"
-                    style={{
-                      width: 10,
-                      height: 16,
-                      animationDelay: `${i * 0.15}s`,
-                      boxShadow: `0 0 8px 2px ${candle.color}80, 0 0 16px 4px ${candle.color}40`,
-                    }}
-                  />
-                )}
-                {candlesBlown && (
-                  <div style={{ width: 10, height: 16 }} className="flex items-center justify-center">
-                    <span style={{ fontSize: 12 }}>💨</span>
-                  </div>
-                )}
-                {/* Wick */}
-                <div style={{ width: 2, height: 4, background: '#78350F', borderRadius: 1 }} />
-                {/* Candle body */}
-                <div
-                  style={{
-                    width: 10,
-                    height: 28,
-                    background: `linear-gradient(180deg, ${candle.color}dd, ${candle.color}88)`,
-                    borderRadius: '3px 3px 1px 1px',
-                    boxShadow: candlesBlown ? 'none' : `0 0 8px ${candle.color}60`,
-                    transition: 'box-shadow 0.5s ease',
-                  }}
-                />
-              </div>
-            ))}
-          </div>
-
-          {/* Cake tiers */}
-          <div className="flex flex-col items-center gap-0">
-            {/* Top tier */}
-            <div
-              className="rounded-xl flex items-center justify-center text-2xl"
-              style={{
-                width: 100,
-                height: 44,
-                background: 'linear-gradient(145deg, #FECDD3, #FCA5A5)',
-                border: '2px solid rgba(244,114,182,0.4)',
-                boxShadow: '0 4px 12px rgba(244,114,182,0.25)',
-              }}
-            >
-              🍓
-            </div>
-            {/* Bottom tier */}
-            <div
-              className="rounded-xl flex items-center justify-center gap-2"
-              style={{
-                width: 140,
-                height: 52,
-                background: 'linear-gradient(145deg, #FCE7F3, #FBCFE8)',
-                border: '2px solid rgba(244,114,182,0.4)',
-                boxShadow: '0 6px 16px rgba(244,114,182,0.2)',
-                marginTop: -2,
-              }}
-            >
-              <span style={{ fontSize: 18 }}>🌸</span>
-              <span style={{ fontSize: 18 }}>🌸</span>
-              <span style={{ fontSize: 18 }}>🌸</span>
-            </div>
-            {/* Plate */}
-            <div
-              style={{
-                width: 160,
-                height: 10,
-                background: 'linear-gradient(90deg, #E9D5FF, #FECDD3, #E9D5FF)',
-                borderRadius: '0 0 8px 8px',
-                marginTop: -1,
-              }}
-            />
-          </div>
+          <img 
+            src={candlesBlown ? "/assets/cake_unlit_1778412228890.png" : "/assets/cake_lit_1778412185674.png"} 
+            alt="Birthday Cake" 
+            className="w-48 h-48 object-contain drop-shadow-2xl"
+            style={{
+              transition: 'all 0.5s ease',
+              transform: phase === 'appearing' ? 'scale(0.9) translateY(20px)' : 'scale(1) translateY(0)',
+              opacity: phase === 'appearing' ? 0 : 1,
+            }}
+          />
         </div>
 
         {/* Text phases */}
@@ -220,7 +150,7 @@ export default function BirthdayCakeModal({ onClose }: BirthdayCakeModalProps) {
               <p className="text-2xl font-bold leading-tight" style={{ color: 'var(--rose-deep)' }}>
                 Happy Birthday
               </p>
-              <p className="text-3xl font-extrabold mt-1 animate-shimmer">
+              <p className="text-3xl font-extrabold mt-1">
                 My Love ❤️
               </p>
               {phase === 'celebration' && (

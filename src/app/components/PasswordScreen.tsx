@@ -5,7 +5,7 @@ import { useRouter } from 'next/navigation';
 import FloatingParticles from './FloatingParticles';
 import AtmosphericBackground from './AtmosphericBackground';
 
-const CORRECT_PASSWORD = '1234';
+const CORRECT_PASSWORD = '2315';
 
 export default function PasswordScreen() {
   const router = useRouter();
@@ -135,7 +135,7 @@ export default function PasswordScreen() {
           <h1 className="text-2xl font-bold leading-tight mb-2" style={{ color: 'var(--rose-deep)' }}>
             A little surprise
             <br />
-            <span className="animate-shimmer text-3xl">for you 💌</span>
+            <span className="text-3xl">for you 💌</span>
           </h1>
           <p className="text-sm mt-3" style={{ color: 'var(--muted-foreground)' }}>
             Enter the secret code to unlock
@@ -206,7 +206,7 @@ export default function PasswordScreen() {
         {/* Hint text */}
         <div className="text-center mt-6">
           <p className="text-xs" style={{ color: 'var(--muted-foreground)', opacity: 0.7 }}>
-            💡 Hint: The year we first met... or maybe 1234 😉
+            💡 Hint: OUR FAV DATES!!!! 😉
           </p>
         </div>
       </div>

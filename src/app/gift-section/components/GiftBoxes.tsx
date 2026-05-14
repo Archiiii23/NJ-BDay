@@ -76,75 +76,24 @@ export default function GiftBoxes({ onSelect, pageVisible }: GiftBoxesProps) {
             }}
           >
             {/* Box body */}
-            <div
-              className="relative w-28 h-24 md:w-36 md:h-28 rounded-2xl flex items-end justify-center pb-3 overflow-hidden"
-              style={{
-                background: `linear-gradient(145deg, rgba(255,255,255,0.9), ${gift.color})`,
-                border: `2px solid ${gift.ribbonColor}40`,
-                boxShadow: hoveredId === gift.id
-                  ? `0 20px 50px ${gift.ribbonColor}50, 0 8px 20px rgba(0,0,0,0.08)`
-                  : `0 8px 24px rgba(0,0,0,0.06), 0 2px 8px rgba(0,0,0,0.04)`,
-                backdropFilter: 'blur(12px)',
-                transition: 'box-shadow 0.3s ease',
-              }}
-            >
-              {/* Ribbon horizontal */}
-              <div
-                className="absolute inset-x-0 top-1/2 h-5 -translate-y-1/2"
-                style={{ background: `linear-gradient(90deg, transparent 0%, ${gift.ribbonColor}60 20%, ${gift.ribbonColor}80 50%, ${gift.ribbonColor}60 80%, transparent 100%)` }}
-              />
-              {/* Ribbon vertical */}
-              <div
-                className="absolute inset-y-0 left-1/2 w-4 -translate-x-1/2"
-                style={{ background: `linear-gradient(180deg, transparent 0%, ${gift.ribbonColor}60 20%, ${gift.ribbonColor}80 50%, ${gift.ribbonColor}60 80%, transparent 100%)` }}
-              />
-
-              {/* Emoji */}
-              <span
-                className="relative z-10 text-3xl md:text-4xl"
+            <div className="relative w-28 h-28 md:w-36 md:h-36 flex items-center justify-center">
+              <img 
+                src="/assets/gift_box_1778412136483.png" 
+                alt="Gift Box" 
+                className="w-full h-full object-contain drop-shadow-xl"
                 style={{
-                  filter: 'drop-shadow(0 2px 6px rgba(0,0,0,0.1))',
-                  transform: hoveredId === gift.id ? 'scale(1.15)' : 'scale(1)',
+                  transform: hoveredId === gift.id ? 'scale(1.1)' : 'scale(1)',
                   transition: 'transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1)',
-                  display: 'block',
                 }}
-              >
-                {gift.emoji}
-              </span>
-
+              />
+              
               {/* Sparkle on hover */}
               {hoveredId === gift.id && (
                 <>
-                  <span className="absolute top-1 right-2 text-xs animate-twinkle">✨</span>
-                  <span className="absolute top-2 left-2 text-xs animate-twinkle" style={{ animationDelay: '0.3s' }}>💫</span>
+                  <span className="absolute top-0 right-0 text-lg animate-twinkle">✨</span>
+                  <span className="absolute bottom-2 left-0 text-lg animate-twinkle" style={{ animationDelay: '0.3s' }}>💫</span>
                 </>
               )}
-            </div>
-
-            {/* Box lid */}
-            <div
-              className="w-32 h-6 md:w-40 md:h-7 -mt-1 rounded-xl flex items-center justify-center"
-              style={{
-                background: `linear-gradient(145deg, rgba(255,255,255,0.95), ${gift.color})`,
-                border: `2px solid ${gift.ribbonColor}50`,
-                boxShadow: `0 -2px 8px ${gift.ribbonColor}20`,
-              }}
-            >
-              {/* Bow */}
-              <div className="flex items-center gap-0.5">
-                <div
-                  className="w-5 h-5 rounded-full opacity-80"
-                  style={{ background: gift.ribbonColor, transform: 'rotate(-20deg) scale(0.7)' }}
-                />
-                <div
-                  className="w-3 h-3 rounded-full"
-                  style={{ background: gift.ribbonColor, opacity: 0.9 }}
-                />
-                <div
-                  className="w-5 h-5 rounded-full opacity-80"
-                  style={{ background: gift.ribbonColor, transform: 'rotate(20deg) scale(0.7)' }}
-                />
-              </div>
             </div>
           </button>
 

@@ -15,7 +15,7 @@ export default function AtmosphericBackground() {
         const x = 50 + Math.sin(frame) * 15;
         const y = 50 + Math.cos(frame * 0.7) * 12;
         gradientRef.current.style.background = `
-          radial-gradient(ellipse at ${x}% ${y}%, rgba(244,114,182,0.28) 0%, rgba(192,132,252,0.18) 35%, rgba(253,186,116,0.1) 60%, rgba(255,241,245,0.95) 100%)
+          radial-gradient(ellipse at ${x}% ${y}%, rgba(253,242,248,0.8) 0%, rgba(252,231,243,0.9) 35%, rgba(251,207,232,0.95) 60%, rgba(249,168,212,1) 100%)
         `;
       }
       rafId = requestAnimationFrame(tick);
@@ -31,7 +31,7 @@ export default function AtmosphericBackground() {
         ref={gradientRef}
         className="absolute inset-0"
         style={{
-          background: 'radial-gradient(ellipse at 50% 50%, rgba(244,114,182,0.28) 0%, rgba(192,132,252,0.18) 35%, rgba(255,241,245,0.95) 100%)',
+          background: 'radial-gradient(ellipse at 50% 50%, rgba(253,242,248,0.8) 0%, rgba(252,231,243,0.9) 35%, rgba(249,168,212,1) 100%)',
           transition: 'background 0.5s ease',
         }}
       />

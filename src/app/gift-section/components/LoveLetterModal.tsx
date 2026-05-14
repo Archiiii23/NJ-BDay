@@ -6,19 +6,7 @@ interface LoveLetterModalProps {
   onClose: () => void;
 }
 
-const LETTER_TEXT = `My Dearest Love,
-
-Today, on your special day, I want you to know just how much you mean to me. Every single moment spent with you feels like a beautiful dream I never want to wake from.
-
-You have this incredible way of making even the most ordinary days feel magical. Your laugh is my favourite sound, and your smile — the thing that makes my whole world brighter.
-
-I am so grateful for every adventure we've shared, every quiet moment, every inside joke, every time you've held my hand and made me feel like everything is going to be okay.
-
-You deserve all the happiness this world has to offer — and I promise to spend every day making sure you know how deeply, truly, endlessly loved you are.
-
-Happy Birthday, my love. This day, like every day, belongs to you.
-
-Forever yours, with all my heart 💌`;
+const LETTER_TEXT = `the calm I never knew I needed and the warmth I always look for. I just want you to know that I'm really happy with you, and I want to keep choosing you every single day. I love you, more than I ever say out loud.`;
 
 export default function LoveLetterModal({ onClose }: LoveLetterModalProps) {
   const [phase, setPhase] = useState<'envelope' | 'opening' | 'letter'>('envelope');
@@ -129,7 +117,7 @@ export default function LoveLetterModal({ onClose }: LoveLetterModalProps) {
               </p>
             </div>
 
-            {/* Envelope SVG */}
+            {/* Envelope Image */}
             <button
               onClick={handleOpenEnvelope}
               className="relative focus:outline-none"
@@ -139,70 +127,23 @@ export default function LoveLetterModal({ onClose }: LoveLetterModalProps) {
               <div
                 className="relative"
                 style={{
-                  width: 160,
-                  height: 110,
+                  width: 220,
+                  height: 180,
                   transition: 'transform 0.3s ease',
                   transform: phase === 'envelope' ? 'scale(1)' : 'scale(1.05)',
                 }}
               >
-                {/* Envelope body */}
-                <div
-                  className="absolute inset-0 rounded-xl"
-                  style={{
-                    background: 'linear-gradient(145deg, #FFF1F5, #FCE7F3)',
-                    border: '2px solid rgba(244,114,182,0.35)',
-                    boxShadow: '0 8px 24px rgba(244,114,182,0.2)',
-                  }}
+                <img 
+                  src="/assets/envelope_open_1778412388816.png" 
+                  alt="Love Letter Envelope"
+                  className="w-full h-full object-contain drop-shadow-xl"
                 />
-
-                {/* Envelope flap */}
-                <div
-                  className="absolute top-0 left-0 right-0"
-                  style={{
-                    height: 60,
-                    background: 'linear-gradient(160deg, #FECDD3, #FCE7F3)',
-                    clipPath: 'polygon(0 0, 100% 0, 50% 60%)',
-                    borderRadius: '10px 10px 0 0',
-                    transformOrigin: 'top center',
-                    transform: phase === 'opening' ? 'rotateX(-160deg)' : 'rotateX(0deg)',
-                    transition: 'transform 1s cubic-bezier(0.4, 0, 0.2, 1)',
-                    border: '1px solid rgba(244,114,182,0.3)',
-                    zIndex: 2,
-                  }}
-                />
-
-                {/* Envelope bottom fold lines */}
-                <div
-                  className="absolute bottom-0 left-0 right-0"
-                  style={{
-                    height: 55,
-                    clipPath: 'polygon(0 100%, 50% 40%, 100% 100%)',
-                    background: 'linear-gradient(180deg, #FECDD3, #FCE7F3)',
-                    borderRadius: '0 0 10px 10px',
-                    zIndex: 1,
-                  }}
-                />
-
-                {/* Heart seal */}
-                <div
-                  className="absolute z-10 flex items-center justify-center"
-                  style={{
-                    top: '50%',
-                    left: '50%',
-                    transform: 'translate(-50%, -50%)',
-                    fontSize: 28,
-                    filter: 'drop-shadow(0 2px 8px rgba(244,114,182,0.4))',
-                    animation: phase === 'envelope' ? 'float-gentle 3s ease-in-out infinite' : 'none',
-                  }}
-                >
-                  💌
-                </div>
-
+                
                 {/* Sparkles */}
                 {phase === 'envelope' && (
                   <>
-                    <span className="absolute -top-3 -right-2 text-sm animate-twinkle">✨</span>
-                    <span className="absolute -bottom-2 -left-2 text-sm animate-twinkle" style={{ animationDelay: '0.7s' }}>💫</span>
+                    <span className="absolute top-2 -right-2 text-xl animate-twinkle">✨</span>
+                    <span className="absolute bottom-4 -left-2 text-xl animate-twinkle" style={{ animationDelay: '0.7s' }}>💫</span>
                   </>
                 )}
               </div>

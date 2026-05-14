@@ -19,51 +19,43 @@ interface Memory {
 const memories: Memory[] = [
 {
   id: 1,
-  src: "https://images.unsplash.com/photo-1695852280006-c475550bc17f",
-  alt: 'Two people sharing a warm embrace outdoors, golden hour light, soft bokeh background',
-  caption: 'our first adventure 🌅',
+  src: "/assets/media__1778756711061.jpg",
+  alt: 'Memory 1',
+  caption: 'beautiful moments 🌸',
   sticker: '💕',
   rotation: 'polaroid-1'
 },
 {
   id: 2,
-  src: "https://img.rocket.new/generatedImages/rocket_gen_img_158548326-1771036167265.png",
-  alt: 'Couple laughing together at a cozy cafe, warm light, coffee cups on table',
-  caption: 'coffee & giggles ☕',
+  src: "/assets/media__1778756711144.jpg",
+  alt: 'Memory 2',
+  caption: 'together forever ✨',
   sticker: '✨',
   rotation: 'polaroid-2'
 },
 {
   id: 3,
-  src: "https://images.unsplash.com/photo-1598067505764-9184bb4948ab",
-  alt: 'Two silhouettes watching a beautiful sunset over the ocean, warm orange sky',
-  caption: 'watching sunsets 🌄',
+  src: "/assets/media__1778756711168.jpg",
+  alt: 'Memory 3',
+  caption: 'happy times 😊',
   sticker: '🌸',
   rotation: 'polaroid-3'
 },
 {
   id: 4,
-  src: "https://images.unsplash.com/photo-1594104117767-ae44cde33cad",
-  alt: 'Two people sharing a sweet moment in a flower garden, pink blossoms surrounding them',
-  caption: 'flower picking day 🌺',
+  src: "/assets/media__1778756711234.jpg",
+  alt: 'Memory 4',
+  caption: 'you & me ❤️',
   sticker: '💗',
   rotation: 'polaroid-4'
 },
 {
   id: 5,
-  src: "https://images.unsplash.com/photo-1689783096050-68aa85153138",
-  alt: 'Hands holding together in warm golden light, delicate and loving gesture',
-  caption: 'always together 🤝',
+  src: "/assets/media__1778756711255.jpg",
+  alt: 'Memory 5',
+  caption: 'making memories 📸',
   sticker: '💖',
   rotation: 'polaroid-5'
-},
-{
-  id: 6,
-  src: "https://images.unsplash.com/photo-1636212538650-1d81bdd7879b",
-  alt: 'Two people dancing under fairy lights at night, magical glowing atmosphere',
-  caption: 'dancing under stars 💫',
-  sticker: '🌟',
-  rotation: 'polaroid-6'
 }];
 
 

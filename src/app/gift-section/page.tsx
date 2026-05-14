@@ -54,7 +54,7 @@ export default function GiftSection() {
             style={{ color: 'var(--rose-deep)' }}
           >
             Gift for you{' '}
-            <span className="animate-shimmer">🎀</span>
+            <span>🎀</span>
           </h1>
         </div>
 
